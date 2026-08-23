@@ -5,6 +5,7 @@
   "main": "backend/server.js",
   "scripts": {
     "start": "node backend/server.js",
+    "up": "bash scripts/start-server.sh",
     "dev": "nodemon backend/server.js",
     "demo": "bash scripts/demo.sh",
     "test-api": "curl -s http://localhost:5001/api/health && echo '' && curl -s -X POST http://localhost:5001/api/cooperatives/register -H 'Content-Type: application/json' -d '{\"name\":\"Nashik Tomato\",\"manager_name\":\"Priya\",\"manager_phone\":\"9876543210\",\"location_lat\":31.5497,\"location_lng\":74.3436}' && echo ''"
